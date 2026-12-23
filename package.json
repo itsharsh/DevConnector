@@ -18,7 +18,7 @@
     "express-validator": "^6.4.1",
     "gravatar": "^1.8.0",
     "jsonwebtoken": "^9.0.0",
-    "mongoose": "^6.13.14",
+    "mongoose": "^9.13.6",
     "requests": "^0.3.0"
   },
   "devDependencies": {
